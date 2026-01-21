@@ -1,0 +1,38 @@
+{
+    "name": "@nevx/auth",
+    "version": "0.2.0",
+    "description": "Stateless, production-grade Web3 Authentication SDK",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch",
+        "test": "vitest",
+        "lint": "tsc --noEmit"
+    },
+    "keywords": [
+        "web3",
+        "auth",
+        "ethereum",
+        "stateless",
+        "sdk",
+        "typescript"
+    ],
+    "author": "Ryan Shelby",
+    "license": "MIT",
+    "peerDependencies": {
+        "viem": "^2.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "happy-dom": "^20.3.3",
+        "tsup": "^8.0.0",
+        "typescript": "^5.0.0",
+        "viem": "^2.0.0",
+        "vitest": "^1.0.0"
+    },
+    "files": [
+        "dist"
+    ]
+}
